@@ -25,7 +25,15 @@ Mountain slopes represent harsh terrains where humans are often required to perf
 
 ### Patent
 - 📝 [Climbing Robot System](https://www.knowledge-share.eu/en/patents/climbing-robot-system)
- 
+
+### Press
+
+- 📝 [Unitrento MAG](https://mag.unitn.it/innovazione/121728/robot-spiderman-ad-alta-quota)
+
+- 📝 [Knowledge Share](https://www.knowledge-share.eu/en/news/a-spider-like-robot-to-go-where-humans-face-danger-alpines-technology-for-mountain-rescue-and-safety)
+
+- 📝 [Il Dolomiti](https://www.ildolomiti.it/altra-montagna/attualita/2026/un-ragno-robot-che-si-muove-sulle-pareti-di-roccia-video-saltera-nellanfratto-irraggiungibile-dove-si-trova-il-ferito-il-nuovo-strumento-che-potrebbe-rivoluzionare-i-soccorsi-in-montagna)
+  https://www.ildolomiti.it/altra-montagna/attualita/2026/un-ragno-robot-che-si-muove-sulle-pareti-di-roccia-video-saltera-nellanfratto-irraggiungibile-dove-si-trova-il-ferito-il-nuovo-strumento-che-potrebbe-rivoluzionare-i-soccorsi-in-montagna
 ---
 ### Videos (newest first)
 
